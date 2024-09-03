@@ -357,17 +357,4 @@ REM The previous command is repeated 100 times (thus performed 101 times total)"
 REPEAT 100 
 REM The previous command is repeated 100 times (thus performed 101 times total)
 </code></pre></div>
-<h2>
-<a id="user-content-compiling" class="anchor" href="#compiling" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Compiling</h2>
-<p>Ducky Scripts are compiled into hex files ready to be named inject.bin and moved to the root of a microSD card for execution by the USB Rubber Ducky. This is done with the tool <a class="internal present" href="/web/20220816200129/http://github.com/hak5darren/USB-Rubber-Ducky/wiki/Duckencoder">duckencoder</a>.</p>
-<p><a class="internal present" href="/web/20220816200129/http://github.com/hak5darren/USB-Rubber-Ducky/wiki/Duckencoder">duckencoder</a> is a cross-platform command-line Java program which converts the Ducky Script syntax into hex files. Usage is:</p>
-<p>As of <a class="internal present" href="/web/20220816200129/http://github.com/hak5darren/USB-Rubber-Ducky/wiki/Duckencoder">duckencoder</a> 1.X usage is:</p>
-<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="usage: duckencode -i [file ..]			encode specified file
-or: duckencode -i [file ..] -o [file ..]	encode to specified file"><pre class="notranslate"><code>usage: duckencode -i [file ..]			encode specified file
-or: duckencode -i [file ..] -o [file ..]	encode to specified file
-</code></pre></div>
-<p>For example on a Linux system:</p>
-<div class="snippet-clipboard-content notranslate position-relative overflow-auto" data-snippet-clipboard-copy-content="java -jar duckencoder.jar -i exploit.txt -o /media/microsdcard/inject.bin"><pre class="notranslate"><code>java -jar duckencoder.jar -i exploit.txt -o /media/microsdcard/inject.bin
-</code></pre></div>
-
-              </div>
+</div>
