@@ -1,5 +1,3 @@
-# CLI
-
 Flipper Studio provides access to the Flipper Zero CLI, here is how to use it.
 
 ## How to open the CLI terminal
